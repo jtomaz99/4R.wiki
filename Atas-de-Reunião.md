@@ -1,0 +1,1 @@
+ Atas referentes às reuniões a fim de oficializar o que foi discutido e registrar a  presença dos membros. 
