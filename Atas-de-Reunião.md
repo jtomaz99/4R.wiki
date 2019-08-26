@@ -75,3 +75,5 @@
     <td colspan="9">Houve um atraso para iniciar a reunião, que seria às 23:00, no Discord. A necessidade de compartilhamento de tela para essa planning nos fez buscar outra ferramenta (Google Meet).</td>
   </tr>
 </table>
+<br>
+<br>
