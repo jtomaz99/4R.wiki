@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <th colspan="9"><b>Sprint 1 - Planning</b></td>
+    <th colspan="9"><b>Sprint 1 - Planning N°1</b></td>
   </tr>
   <tr>
     <td colspan="2"><b>Data</b></td>
@@ -66,7 +66,7 @@
   </tr>
   <tr>
     <td colspan="2"><b>Término</b></td>
-    <td colspan="7">12:40</td>
+    <td colspan="7">00:40</td>
   </tr>
    <tr>
     <th colspan="9">Observações</b></td>
@@ -82,7 +82,7 @@
 
 <table
   <tr>
-    <th colspan="9"><b>Sprint 1 - Planning</b></td>
+    <th colspan="9"><b>Sprint 1 - Planning N°2</b></td>
   </tr>
   <tr>
     <td colspan="2"><b>Data</b></td>
