@@ -126,7 +126,7 @@
   <tr>
     <td colspan="2">Ivan Lima</td>
     <th colspan="1"><b></b></td>
-    <th colspan="5">N/A</td>
+    <th colspan="5">Compromisso médico</td>
   </tr>
   <tr>
     <td colspan="2">José Tomáz</td>
