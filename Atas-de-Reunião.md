@@ -243,6 +243,6 @@
     <th colspan="9">Observações</b></td>
   </tr>
   <tr>
-    <td colspan="9"><br></td>
+    <td colspan="9">N/A</td>
   </tr>
 </table>
